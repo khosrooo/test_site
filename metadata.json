@@ -1,0 +1,5 @@
+{
+  "name": "GoMeal Dashboard",
+  "description": "A high-fidelity food delivery dashboard clone featuring a responsive layout, interactive dish browsing, and an AI-powered meal recommender using the Gemini API.",
+  "requestFramePermissions": []
+}
